@@ -12,7 +12,7 @@ excerpt: ""
 
 Delphi Xe2 기준입니다.
 
--1 먼저 VCL Forms Application 을 생성합니다.
+1. 먼저 VCL Forms Application 을 생성합니다.
 프로젝트를 저장하고 폼위에 Panel 컴포넌트를 올립니다.
 Screen 으로 사용할 패널입니다.
 Screen Panel의 Caption 을 지우고
@@ -20,17 +20,17 @@ Align 프로퍼티를 alClient 로 설정합니다.
 그리고 Panel 을 하나 더 올립니다. 버튼올릴 패널입니다.
 Caption 을 지우고 Align 프로퍼티를 alBotton으로 설정합니다.
 
--2 uses 절에 Winapi.DirectShow9, Winapi.ActiveX 를 추가합니다.
+2. uses 절에 Winapi.DirectShow9, Winapi.ActiveX 를 추가합니다.
 
--3 private 절에 동영상 플레이어에서 사용할 기본 개체를 선언합니다.
+3. private 절에 동영상 플레이어에서 사용할 기본 개체를 선언합니다.
 FilterGraph: IGraphBuilder; //필터그래프의 인터페이스 중의 하나.
 MediaControl: IMediaControl; // 미디어 제어 인터페이스 Play, Stop, Pause.
 VideoWindow: IVideoWindow; // 영상 제어 인터페이스
 
--4 Form Create 이벤트에서
+4. Form Create 이벤트에서
 CoInitialize(nil); //COM을 초기화한다.
 
--5 Form Show 이벤트에서 필터그레프 및 인터페이스를 Create 한다.
+5. Form Show 이벤트에서 필터그레프 및 인터페이스를 Create 한다.
 <pre>
 <code>
 if Failed(CoCreateInstance(CLSID_FilterGraph, nil, CLSCTX_INPROC_SERVER, IID_IFilterGraph, FilterGraph)) then Exit;
@@ -40,7 +40,7 @@ if Failed(FilterGraph.QueryInterface(IID_IVideoWindow,VideoWindow)) then Exit;
 </code>
 </pre>
 
--6 폼위에 버튼을 올린후 Click 이벤트에
+6. 폼위에 버튼을 올린후 Click 이벤트에
 변수선언을 한후
 <pre>
 <code>
@@ -66,7 +66,7 @@ end;
 </pre>
 이제 Panel 위에 재생하려는 영상이 플레이 됩니다.
 
--7 Form Close 이벤트에
+7. Form Close 이벤트에
 <pre>
 <code>
 // 중지
@@ -92,7 +92,7 @@ CoUninitialize; //COM을 셧다운시킨다.
 
 <p align="center"><img src="/assets/images/DirectShow1.PNG" alt="화면1"/></p>
 
--8 열기 버튼 클릭했을때 파일 선택창 나오도록 하기
+8. 열기 버튼 클릭했을때 파일 선택창 나오도록 하기
 <pre>
 <code>
 with TOpenDialog.Create(Self) do\
@@ -109,7 +109,7 @@ end;
 </code>
 </pre>
 
--9 미디어 불러오는 코드 프로시져로 변경
+9. 미디어 불러오는 코드 프로시져로 변경
 <pre>
 <code>
 procedure TfrmMain.LoadMedia(filename: String);
@@ -137,7 +137,7 @@ end;
 </code>
 </pre>
 
--10 재생/일시정지 토클 버튼 추가
+10. 재생/일시정지 토클 버튼 추가
 화면에 버튼 컴포넌트를 추가한후 OnClick 이벤트에
 <pre>
 <code>
@@ -152,7 +152,7 @@ end;
 </code>
 </pre>
 
--11 영상을 재생한후 프로그램을 크기를 바꾸보면 처음 재생했던 패널 크기로만 영상이 재생되는걸 알수 있습니다.
+11. 영상을 재생한후 프로그램을 크기를 바꾸보면 처음 재생했던 패널 크기로만 영상이 재생되는걸 알수 있습니다.
 패널 OnResize 이벤트에
 <pre>
 <code>
@@ -167,7 +167,7 @@ if Assigned(VideoWindow) then
 우선 위 화면 같이 트랙바와 라벨컴포넌트를 이용해
 타임라인 재어와 재생시간 표시를 해보겠습니다.
 
--12 트랙바 컨트롤을 화면에 추가합니다.
+12. 트랙바 컨트롤을 화면에 추가합니다.
 강좌 9에서 만든 LoadMedia 함수에 총재생시간을 구해서 트랙바의 MAX 값과 Min 값을 세팅해줍니다.
 
 //총 재생 시간 구하기
@@ -179,7 +179,7 @@ TrackBar1.Min := 0;
 </code>
 </pre>
 
--13 트랙바 OnChange 이벤트에 아래와 같이 코딩해줍니다.
+13. 트랙바 OnChange 이벤트에 아래와 같이 코딩해줍니다.
 <pre>
 <code>
 If Assigned(MediaPosition) then Begin
@@ -192,7 +192,7 @@ End;
 </code>
 </pre>
 
--14 타이머 컴포넌트를 하나 추가하고
+14. 타이머 컴포넌트를 하나 추가하고
 OnTimer 이벤트에
 <pre>
 <code>
@@ -214,7 +214,7 @@ end;
 LockTrack 전역변수를 사용하는 이유는 타이머 이벤트에서 트랙바 포지션을 바꿀때
 OnChange 이벤트를 타지 않게 하기 위해서
 
--15 SecontToTimeStr 함수 만들기
+15. SecontToTimeStr 함수 만들기
 <pre>
 <code>
 function TfrmMain.SecondToTimeStr(Sec: Double): string;
