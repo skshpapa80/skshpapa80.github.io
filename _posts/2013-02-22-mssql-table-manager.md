@@ -8,7 +8,7 @@ excerpt: ""
 
 요즘 MS SQL서버를 주로 만집니다. 회사에서 주로 쓰는DB라서 말이죠.. 그래서 MS SQL 서버 테이블 수정하는 법을 간단히 정리해봅니다.
 
-1. 테이블 필드 수정하기
+### 1. 테이블 필드 수정하기
 <pre>
 <code>
 	alter table 테이블명
@@ -19,7 +19,7 @@ excerpt: ""
 </code>
 </pre>
 
-2. 필드 삭제하기
+### 2. 필드 삭제하기
 <pre>
 <code>
 	alter table 테이블명 drop 필드명
@@ -27,7 +27,7 @@ excerpt: ""
 </code>
 </pre>
 
-3. 필드 추가하기
+### 3. 필드 추가하기
 <pre>
 <code>
 	alter table 테이블명 add 필드명 필드 타입
@@ -35,7 +35,7 @@ excerpt: ""
 </code>
 </pre>
 
-4. 프로시져명 변경
+### 4. 프로시져명 변경
 <pre>
 <code>
 	alter 로 가능할줄 았앗는데.. 
@@ -44,7 +44,7 @@ excerpt: ""
 </code>
 </pre>
 
-5. 필드 자동 증가값 초기화
+### 5. 필드 자동 증가값 초기화
 <pre>
 <code>
 	테이블에 자동증가 로 설정된 값을 초기화 하는 방법
@@ -53,7 +53,7 @@ excerpt: ""
 </code>
 </pre>
 
-6. 패스워드 암호화
+### 6. 패스워드 암호화
 
 MSSQL 에도 mysql 의 password 함수와 비슷한 기능의 함수가 있습니다. <br />
 바로 pwdencrypt 와 pwdcompare <br />
