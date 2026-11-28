@@ -1,0 +1,46 @@
+/* 코드 블록 문법 색 (Jekyll rouge 하이라이터용)
+   ```sql, ```pascal 처럼 언어를 적은 코드 블록에 적용돼요.
+   배경 #f0ece4 위에서 글자 대비 4.5:1 이상인 색만 씁니다. */
+
+.highlight {
+  color: #2b2724;
+  tab-size: 4;
+  -moz-tab-size: 4;
+
+  /* 주석 */
+  .c, .ch, .cm, .c1, .cs, .cd { color: #6b6156; font-style: italic; }
+  .cp, .cpf { color: #8a4f14; }                       /* #include 같은 전처리 */
+
+  /* 키워드: SELECT, begin, if, procedure ... */
+  .k, .kc, .kd, .kn, .kp, .kr, .kv { color: #a33f12; font-weight: 600; }
+  .kt { color: #8a5300; }                              /* 자료형: int, varchar */
+
+  /* 문자열 */
+  .s, .s1, .s2, .sa, .sb, .sc, .sd, .dl, .sh, .sx, .sr, .ss { color: #3b6b2a; }
+  .se, .si { color: #2f5a20; font-weight: 600; }       /* \n 같은 이스케이프 */
+
+  /* 숫자 */
+  .m, .mb, .mf, .mh, .mi, .mo, .mx, .il { color: #7a3a8f; }
+
+  /* 이름 */
+  .nf, .fm { color: #255a8c; }                         /* 함수 이름 */
+  .nc, .nn, .ne { color: #255a8c; font-weight: 600; }  /* 클래스·네임스페이스 */
+  .nb, .bp { color: #8a5300; }                         /* 내장 함수 */
+  .na, .nt { color: #a33f12; }                         /* 속성·태그 */
+  .nd { color: #7a3a8f; }                              /* @어노테이션 */
+  .nv, .vc, .vg, .vi, .vm { color: #1f6466; }          /* 변수: @V_A */
+  .no { color: #7a3a8f; }
+
+  /* 연산자 */
+  .o { color: #5c524a; }
+  .ow { color: #a33f12; font-weight: 600; }            /* and, or, not */
+
+  /* 하이라이터가 모르는 글자(한글 등)는 강조하지 않음 */
+  .err { color: inherit; background: none; }
+
+  /* diff */
+  .gd { color: #a3241c; background: #f6dcd6; }
+  .gi { color: #2f5a20; background: #dcebd3; }
+  .ge { font-style: italic; }
+  .gs { font-weight: 600; }
+}

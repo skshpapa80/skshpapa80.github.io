@@ -39,4 +39,4 @@ Download your favorite YouTube videos as mp3 files without registration.<br/>
 
 ### 신공략 중국어 초급편 mp3 받는곳
 
-<a href="http://www.econote.co.kr/main/view_post.asp?post_seq_no=60157">http://www.econote.co.kr/main/view_post.asp?post_seq_no=60157</a> <br/>중국어 공부에 유용할꺼 같은 자료가 있어서 소개해드립니다.   신공량 중국어 초급편 mp3자료 입니다.
+<a href="http://www.econote.co.kr/main/view_post.asp?post_seq_no=60157">http://www.econote.co.kr/main/view_post.asp?post_seq_no=60157</a> <br/>중국어 공부에 유용할 거 같은 자료가 있어서 소개해드립니다.   신공량 중국어 초급편 mp3자료 입니다.

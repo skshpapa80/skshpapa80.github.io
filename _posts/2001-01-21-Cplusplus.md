@@ -7,8 +7,7 @@ excerpt: ""
 ---
 
 ### 성적 구분
-<pre>
-<code>
+```cpp
 #include <iostream.h>
 void main()
 {
@@ -30,8 +29,7 @@ void main()
 	else
 		cout << score << "," << "F" << "\n";
 }
-</code>
-</pre>
+```
 
 ### 설명
 * 기초적인 소스

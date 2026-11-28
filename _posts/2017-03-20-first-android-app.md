@@ -25,7 +25,7 @@ MOLD(금형) 관련 회사라 주로 금형 관리 프로그램들을 만드는
 * RFID TAG 페이지(RFID 리더기 블루투스 페어링 포함)
 * 금형실사 페이지
 
-블루투스 장비와 페어링 해서 통신하는 부분이 있지만 제일 어려웠습니다.  그 부분을 빼고 나머지는 하이브리드 앱으로 구현하면 쉽게 구현할수 있을꺼 같았습니다.
+블루투스 장비와 페어링 해서 통신하는 부분이 있지만 제일 어려웠습니다.  그 부분을 빼고 나머지는 하이브리드 앱으로 구현하면 쉽게 구현할수 있을 거 같았습니다.
 DB 처리 쪽은 JSP를 이용해서 만들고 Jquery Mobile로 UI를 디자인해서 만들었습니다. 블루투스 장비와 통신하는 부분은 제조사의 SDK를 이용해서 만들었고요.
 이클립스랑 JAVA 문법에 익숙하지도 않고 안드로이드 특성도 이해하지 못해 많은 난항을 거처 약 두 달 반만에 완성을 하였습니다.
 
@@ -48,24 +48,23 @@ JSP를 사용한 이유는 기존 웹계정에 올려야 하는데 그 웹 시�
 ### 안드로이드 앱 연동 소스
 
 안드로이드 소스 코드
-<pre>
-    <code>
+
+```java
     // 앱에서 자바스크립트 사용가능하도록
     webView.getSettings().setJavaScriptEnabled(true);
     // 웹앱과 통신할 코드
     class JsObject {
         @JavascriptInterface
-        public String caljs(String arg) { 
+        public String caljs(String arg) {
             //기능을 수행할코드
             return “”;
         }
     }
     webView.addJavascriptInterface(new JsObject(), “android”);
 
-웹페이지에서 호출 다음과 같습니다. 
-window.android.caljs(“”); 
-    </code>
-</pre>
+웹페이지에서 호출 다음과 같습니다.
+window.android.caljs(“”);
+```
 
 ### 마무리
 

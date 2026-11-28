@@ -25,6 +25,6 @@ Delphi 로 작성되었으며 DirectShow 프로그래밍 강좌를 하면서 <br
 다음에는 자막을 화면 위에 뿌려봐야겠네요^^ <br />
 자막을 화면에 뿌리려면 overlaly 를 구현해야 겠네요 <br />
 그리고 소스는 github에 올렸어요! <br />
-앞으로 수정되는데로 바로바로 커밋해볼께요 !!!
+앞으로 수정되는 대로 바로바로 커밋해 볼게요 !!!
 
 [https://github.com/skshpapa80/BasePlayer](https://github.com/skshpapa80/BasePlayer)
