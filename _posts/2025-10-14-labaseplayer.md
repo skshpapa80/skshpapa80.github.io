@@ -31,5 +31,6 @@ Lazarus 기반에서 작성되었으며 DirectShow을 사용하여 동영상을 
 
 #### 관련 포스트
 
-* SmallPlayer 개발이야기 : [https://skshpapa80.github.io/2018/03/01/smallplayer/](https://skshpapa80.github.io/2018/03/01/smallplayer/)
-* DirectShow 강좌 : [https://raycho-dev.tistory.com/120](https://raycho-dev.tistory.com/120)
+* [SmallPlayer 개발이야기](https://skshpapa80.github.io/2018/03/01/smallplayer/)
+* [DirectShow 강좌](https://skshpapa80.github.io/2013/03/20/Delphi-DirectShow/)
+* [DirectShow 자막처리](https://skshpapa80.github.io/2015/09/25/directshow-smi/)

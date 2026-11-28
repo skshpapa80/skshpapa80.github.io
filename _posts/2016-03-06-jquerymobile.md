@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Jquery Mobile 삽질기.."
-date: 2018-03-31
+date: 2016-03-06
 tags: [프로그래밍]
 excerpt: "Jquery Mobile"
 ---
