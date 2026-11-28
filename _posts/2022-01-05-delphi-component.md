@@ -1,12 +1,12 @@
 ---
 layout: post
 title: "Delphi 자작 컴포넌트"
-date: 2024-03-13
-tags: [프로젝트]
-excerpt: "Delphi Homebrew Component"
+date: 2022-01-05
+tags: [프로그래밍]
+excerpt: "Delphi"
 ---
 
-### 자작 컴포넌트
+### Delphi 자작 컴포넌트 Skshpapa80_pack
 
 <p align="center"><img src="/assets/images/component.png" alt="Delphi Component" width="400"/>
 <br />Delphi Component</p>
@@ -23,6 +23,5 @@ excerpt: "Delphi Homebrew Component"
 * khReport : 출력 기능
 * khTrayIcon : 트레이 아이콘 제어
 
-#### 컴포넌트 소스
-
-[https://github.com/skshpapa80/skshpapa80_pack](https://github.com/skshpapa80/skshpapa80_pack])
+### 컴포넌트 소스
+[https://github.com/skshpapa80/skshpapa80_pack](https://github.com/skshpapa80/skshpapa80_pack)

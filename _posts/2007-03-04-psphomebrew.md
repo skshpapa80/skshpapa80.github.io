@@ -44,4 +44,4 @@ OGG 파일 재생할 때 다운되는 버그 잡음
 
 ### PSP 개발자료
 
-[PSP 개발환경 – PSPToolKit](https://raycho-dev.tistory.com/136)
+[PSP 개발환경 – PSPToolKit](https://skshpapa80.github.io/2013/03/07/psp-toolkit/)
