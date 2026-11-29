@@ -32,6 +32,6 @@ psptoolchain 컴파일하는 시간 장난아니게 길어서 PSP 개발이 힘�
 
 psptoolkit 홈페이지 [http://code.google.com/p/psptoolkit/](http://code.google.com/p/psptoolkit/)
 
-Precompiled PSP Toochain with latest updates and libraries
+Precompiled PSP Toolchain with latest updates and libraries
 위페이지에 접속하신후 download 에서 PSPToolKit StarterPack Version 1.0 받으시면 됩니다.
 

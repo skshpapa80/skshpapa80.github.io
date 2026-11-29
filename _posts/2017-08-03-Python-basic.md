@@ -49,11 +49,11 @@ print("=" * 50)
 ```python
 import math
 
-print "-- 원 면적 계산 프로그램 --"
-r = input(" 반지름 입력 : ")
+print("-- 원 면적 계산 프로그램 --")
+r = float(input(" 반지름 입력 : "))
 
-cal = math.pi*r*r;    #r*r==r**2
-print "반지름 : ",r,", 원면적 : ",cal
+cal = math.pi*r*r    #r*r==r**2
+print("반지름 : ", r, ", 원면적 : ", cal)
 ```
 
 ### 6 삼각함수 구하기
@@ -62,13 +62,13 @@ print "반지름 : ",r,", 원면적 : ",cal
 
 ```python
 import math
-print "-- 삼가함수 구하기 --"
-degree = input(" 상수 입력 : ")
+print("-- 삼각함수 구하기 --")
+degree = float(input(" 상수 입력 : "))
 rad = math.pi * degree /180.0
 
-print " sin : ",math.sin(rad)
-print " cos : ",math.cos(rad)
-print " tan : ",math.tan(rad)
+print(" sin : ", math.sin(rad))
+print(" cos : ", math.cos(rad))
+print(" tan : ", math.tan(rad))
 ```
 
 ### 7 BMI 계산기
@@ -77,10 +77,10 @@ print " tan : ",math.tan(rad)
 print("-- BMI 계산기 --")
  
 num1 = input("키를 입력하세요. : ")
-num2 = input("몸무개를 입력하세요. : ")
+num2 = input("몸무게를 입력하세요. : ")
  
 key = int(num1) / 100 #m 환산된 키
-weight = int(num2) #몸무개
+weight = int(num2) #몸무게
  
 key = key * key #bmi 식 의 키
 bmi = weight / key

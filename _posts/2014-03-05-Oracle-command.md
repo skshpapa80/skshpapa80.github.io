@@ -39,7 +39,7 @@ extent management local autoallocate;
 
 ```sql
 -- 옵션
-NCLUDING CONTENTS AND DATAFILES : 모든 내용 삭제
+INCLUDING CONTENTS AND DATAFILES : 모든 내용 삭제
 CASCADE CONSTRAINTS : 종속된 제약 조건 삭제
 
 -- 명령어
@@ -61,7 +61,8 @@ CONNECT: 데이터베이스 접속 권한
 
 RESOURCE : 테이블 생성 권한
 
--- 유저생성 
+```sql
+-- 유저생성
 CREATE USER USERNAME IDENTIFIED BY "PASSWORD" -- PASSWORD
 DEFAULT TABLESPACE TABLESPACENAME
 TEMPORARY TABLESPACE TEMP;            -- 생략가능
@@ -81,6 +82,7 @@ ALTER USER USERNAME QUOTA 50M ON TABLESPACENAME;
 ALTER USER USERNAME
 QUOTA UNLIMITED ON TABLESPACENAME;
 */
+```
 
 ### 유저 정보 확인
 
@@ -89,7 +91,7 @@ QUOTA UNLIMITED ON TABLESPACENAME;
 SELECT * FROM DBA_USERS;
 -- 현재 접속 유저의 DEFAULT TABLE SPACE 보기.
 SELECT DEFAULT_TABLESPACE FROM USER_USERS;
--- 현재 접속 유저에게 부여된 권환 보기.
+-- 현재 접속 유저에게 부여된 권한 보기.
 SELECT * FROM USER_SYS_PRIVS;
 -- 분할 저장(Segment)할 수 있는 테이블 스페이스 현재 할당량 조회.
 SELECT * FROM USER_TS_QUOTAS;

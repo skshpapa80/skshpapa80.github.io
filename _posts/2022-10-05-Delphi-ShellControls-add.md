@@ -1,12 +1,12 @@
 ---
 layout: post
-title: "[Delphi] ShellContols 컴포넌트 등록법"
+title: "[Delphi] ShellControls 컴포넌트 등록법"
 date: 2022-10-05
 tags: [프로그래밍]
 excerpt: "Delphi"
 ---
 
-### ShellContols 컴포넌트 등록법
+### ShellControls 컴포넌트 등록법
 
 Delphi 설치시 컴포넌트 팔레트에 기본적으로 등록이 되지 않아서 
 등록하는 방법을 소개합니다. 
@@ -40,7 +40,9 @@ Vcl.Shell.ShellCtrls.pas 소스를 열어서
 
 interface 섹션 가장 마지막에 
 
+```pascal
 procedure Register;
+```
 
 추가합니다. 
 
