@@ -183,7 +183,7 @@ console.log(fruits);
 
 GitHub Repository
 
-👉 basket.js GitHub
+[👉 basket.js GitHub](https://github.com/addyosmani/basket.js)
 
 #### basket.js란?
 basket.js는 자바스크립트 파일을 로컬 스토리지에 캐싱하여 웹사이트 성능을 향상시키는 라이브러리입니다.
