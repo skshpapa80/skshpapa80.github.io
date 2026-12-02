@@ -83,7 +83,7 @@ permalink: /portfolio/
     <li class="portfolio-item">
       <h3 class="portfolio-item__title">Lotus 123 파일 읽는 프로그램</h3>
       <p class="portfolio-item__desc">레거시 Lotus 123 파일을 읽는 프로그램</p>
-      <p class="portfolio-item__more"><a href="{{ site.baseurl }}{% post_url 2007-05-24-lotusread %}">더 읽기</a></p>
+      <p class="portfolio-item__more"><a href="{{ site.baseurl }}{% post_url 2007-05-22-lotusread %}">더 읽기</a></p>
     </li>
     <li class="portfolio-item">
       <h3 class="portfolio-item__title">사진 정리 프로그램 (Photodate)</h3>
