@@ -28,7 +28,7 @@ excerpt: "Python"
 
 필요한 라이브러리를 설치합니다. (기존 2~3편의 building\_manager.db가 같은 폴더에 있어야 합니다!)
 
-```
+```bash
 pip install streamlit pandas
 ```
 
@@ -36,7 +36,7 @@ pip install streamlit pandas
 
 프로젝트 폴더에 app.py 파일을 만들고 아래 코드를 작성해 줍니다.
 
-```
+```python
 import streamlit as st
 import pandas as pd
 import sqlite3
@@ -246,7 +246,7 @@ elif menu == "💰 관리비 정산기":
 
 터미널에서 아래 명령어를 실행해 보세요!
 
-```
+```bash
 streamlit run app.py
 ```
 
@@ -254,7 +254,7 @@ streamlit run app.py
 
 \* 혹시 실행이 안될경우
 
-```
+```bash
 python -m streamlit run app.py
 ```
 

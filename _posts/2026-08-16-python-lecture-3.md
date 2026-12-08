@@ -24,13 +24,13 @@ excerpt: "Python"
 
 먼저 필요한 라이브러리를 설치합니다.
 
-```
+```bash
 pip install pandas
 ```
 
 이어서 SQLite DB와 연동하여 관리비를 자동으로 산정하고 분석 리포트를 생성하는 파이썬 코드를 작성합니다.
 
-```
+```python
 import sqlite3
 import pandas as pd
 from datetime import datetime
@@ -138,7 +138,7 @@ if __name__ == "__main__":
 
 코드를 실행하면 콘솔에 다음과 같이 깔끔하게 정산된 내역과 요약 리포트가 출력됩니다!
 
-```
+```text
 [📋 호실별 청구 내역]
  room_number  tenant_name  monthly_rent  total_maintenance  total_invoice
          101   망고 소프트        850000           103700.0       953700.0

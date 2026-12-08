@@ -34,13 +34,13 @@ edge-tts는 Microsoft Edge의 온라인 음성 합성 서비스를 사용할 수
 
 먼저 pip를 이용하여 edge-tts를 설치합니다.
 
-```
+```bash
 pip install edge-tts
 ```
 
 설치 확인
 
-```
+```bash
 pip show edge-tts
 ```
 
@@ -48,7 +48,7 @@ pip show edge-tts
 
 아래 코드는 문자열을 MP3 파일로 저장합니다.
 
-```
+```python
 import asyncio
 import edge_tts
 
@@ -62,7 +62,7 @@ async def main():
 asyncio.run(main())
 ```
 
-```
+```python
 VOICE = "ko-KR-SunHiNeural"
 ```
 
@@ -74,7 +74,7 @@ VOICE = "ko-KR-SunHiNeural"
 
 텍스트 설정
 
-```
+```python
 TEXT = "안녕하세요. Python edge-tts 예제입니다."
 ```
 
@@ -82,7 +82,7 @@ TEXT = "안녕하세요. Python edge-tts 예제입니다."
 
 MP3 저장
 
-```
+```python
 await communicate.save("output.mp3")
 ```
 
@@ -92,7 +92,7 @@ await communicate.save("output.mp3")
 
 프로그램 실행 후 사용자가 문장을 입력하면 MP3 파일로 저장되는 예제입니다.
 
-```
+```python
 import asyncio
 import edge_tts
 
@@ -115,7 +115,7 @@ print("음성 파일이 저장되었습니다.")
 
 예제 텍스트 파일
 
-```
+```text
 Sample.txt
 
 파이썬으로 텍스트를 읽어 음성 파일로 만드는 예제입니다.
@@ -123,7 +123,7 @@ Sample.txt
 
 코드
 
-```
+```python
 import asyncio
 import edge_tts
 
@@ -156,7 +156,7 @@ asyncio.run(main())
 
 느리게 읽기
 
-```
+```python
 communicate = edge_tts.Communicate(
     TEXT,
     VOICE,
@@ -166,7 +166,7 @@ communicate = edge_tts.Communicate(
 
 빠르게 읽기
 
-```
+```python
 communicate = edge_tts.Communicate(
     TEXT,
     VOICE,
@@ -176,7 +176,7 @@ communicate = edge_tts.Communicate(
 
 음성 볼륨 조절
 
-```
+```python
 communicate = edge_tts.Communicate(
     TEXT,
     VOICE,
@@ -186,7 +186,7 @@ communicate = edge_tts.Communicate(
 
 음성 높이(Pitch) 조절
 
-```
+```python
 communicate = edge_tts.Communicate(
     TEXT,
     VOICE,

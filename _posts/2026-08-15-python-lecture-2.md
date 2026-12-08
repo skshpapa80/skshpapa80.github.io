@@ -30,7 +30,7 @@ excerpt: "Python"
 
 파이썬의 sqlite3 모듈을 활용하여 데이터베이스 생성, 입주사 등록, 조회, 수정, 삭제 기능을 클래스 형태로 구현해 봅시다.
 
-```
+```python
 import sqlite3
 from typing import Optional, List, Dict
 

@@ -31,7 +31,7 @@ excerpt: "Python"
 
 가장 먼저 건물의 '호실(Room)'과 '입주사(Tenant)' 정보를 다룰 핵심 클래스를 정의합니다. Python의 dataclass를 사용하면 깔끔하게 객체를 정의할 수 있습니다.
 
-```
+```python
 from dataclasses import dataclass
 from datetime import datetime
 from typing import Optional

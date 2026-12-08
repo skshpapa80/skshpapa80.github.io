@@ -22,14 +22,14 @@ EXIF(Exchangeable Image File Format)는 사진에 저장되는 메타데이터�
 
 예시:
 
-```
+```text
 DateTimeOriginal : 2024:07:15 14:32:11
 Model            : iPhone 15 Pro
 GPSLatitude      : 37.5665
 GPSLongitude     : 126.9780
 ```
 
-```
+```bash
 pip install pillow
 ```
 
@@ -39,7 +39,7 @@ Pillow는 Python에서 이미지를 다루기 위한 대표적인 라이브러�
 
 먼저 한 장의 사진에서 EXIF 정보를 확인해 보겠습니다.
 
-```
+```python
 from PIL import Image
 from PIL.ExifTags import TAGS
 
@@ -61,7 +61,7 @@ for tag_id, value in exif_data.items():
 
 사진 정리를 위해서는 날짜 정보만 있으면 됩니다.
 
-```
+```python
 from PIL import Image
 from PIL.ExifTags import TAGS
 
@@ -92,7 +92,7 @@ print(date)
 
 폴더명을 만들기 쉽게 변환합니다.
 
-```
+```python
 from datetime import datetime
 
 date_string = "2025:01:17 10:39:10"
@@ -119,7 +119,7 @@ print(folder_name)
 
 실행 후
 
-```
+```text
 원본사진
  ├─ 2025-01-12
  │   └─ 20250112_122640.jpg
@@ -130,7 +130,7 @@ print(folder_name)
 
 #### 7\. 전체코드
 
-```
+```python
 import os
 import shutil
 from datetime import datetime
@@ -226,7 +226,7 @@ if __name__ == "__main__":
 
 이 경우 파일 생성일을 사용하도록 개선할 수 있습니다.
 
-```
+```python
 import os
 from datetime import datetime
 
@@ -241,7 +241,7 @@ def get_file_date(file_path):
 
 적용 예시
 
-```
+```python
 if photo_date:
     dt = datetime.strptime(
         photo_date,
@@ -257,13 +257,13 @@ else:
 
 사진 수가 많은 경우 하루 단위보다 월 단위가 관리하기 쉽습니다.
 
-```
+```python
 folder_name = dt.strftime("%Y-%m")
 ```
 
 결과
 
-```
+```text
 Photos
  ├─ 2024-01
  ├─ 2024-02
@@ -273,13 +273,13 @@ Photos
 
 또는
 
-```
+```python
 folder_name = dt.strftime("%Y/%m")
 ```
 
 결과
 
-```
+```text
 Photos
  ├─ 2024
  │   ├─ 01
