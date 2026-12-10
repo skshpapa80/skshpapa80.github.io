@@ -1,0 +1,20 @@
+{% comment %}
+  front matter에 series: csharp-mes 와 ep: 번호 가 있는 글을 자동으로 모아 목차를 만듭니다.
+  새 편을 올리면 이전 글들의 목차도 자동으로 갱신됩니다.
+{% endcomment %}
+{% assign eps = site.posts | where: "series", "csharp-mes" | sort: "ep" %}
+<nav class="series-nav" style="margin:2rem 0;padding:1rem 1.25rem;border:1px solid #ddd;border-radius:8px;">
+  <strong>📚 C# MES 만들기 시리즈 ({{ eps.size }}편)</strong>
+  <ol style="margin:.5rem 0 0;">
+  {% for p in eps %}
+    <li>
+      {% if p.url == page.url %}
+        <strong>{{ p.title }}</strong> ← 지금 보는 글
+      {% else %}
+        <a href="{{ p.url | relative_url }}">{{ p.title }}</a>
+      {% endif %}
+    </li>
+  {% endfor %}
+  </ol>
+  <p style="margin:.5rem 0 0;">▶ <a href="https://www.youtube.com/@CodingPlusPlusTube">YouTube 채널에서 전체 강좌 보기</a></p>
+</nav>
