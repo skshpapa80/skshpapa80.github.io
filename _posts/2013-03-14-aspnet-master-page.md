@@ -4,6 +4,7 @@ title: "ASP.NET 마스터 페이지 사용하기"
 date: 2013-03-14
 tags: [프로그래밍]
 excerpt: ""
+description: "ASP.NET 2.0 마스터 페이지 사용법. 공통 레이아웃을 마스터 페이지에 두고 ContentPlaceHolder로 바뀌는 영역만 콘텐츠 폼에서 채우는 방식을 설명합니다."
 ---
 
 ASP.NET 마스터 페이지 사용하기

@@ -4,6 +4,7 @@ title: "오라클 명령어"
 date: 2014-03-05
 tags: [프로그래밍]
 excerpt: ""
+description: "오라클 DB 관리 명령어 정리. 테이블스페이스 확인·생성·삭제, 사용자 생성과 권한(CONNECT, RESOURCE, DBA) 부여·회수, 사용자 정보 조회."
 ---
 
 ### 테이블 스페이스 확인

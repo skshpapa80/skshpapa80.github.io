@@ -4,6 +4,7 @@ title: "오늘 나들이용 김밥"
 date: 2015-09-20
 tags: [일상]
 excerpt: ""
+description: "서울시청 차 없는 거리 행사에 가며 아내가 싸 준 불고기 나들이 김밥."
 ---
 
 <p align="center"><img src="/assets/images/20150920_121234.jpg" alt="" width="400"/></p>

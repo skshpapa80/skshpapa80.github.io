@@ -4,6 +4,7 @@ title: "파노라마 사진"
 date: 2017-02-28
 tags: [일상]
 excerpt: ""
+description: "휴대폰을 바꾸고 처갓집에서 찍어 본 일출 파노라마 사진."
 ---
 
 <p align="center"><img src="/assets/images/tumblr_om2nzkQ7U11tvfaqso1_1280.jpg" alt="" width="400"/></p>

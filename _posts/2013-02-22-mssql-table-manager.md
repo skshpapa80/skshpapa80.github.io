@@ -4,6 +4,7 @@ title: "MS SQL 서버 테이블 수정하기/자동증가값 초기화/패스워
 date: 2013-02-22
 tags: [프로그래밍]
 excerpt: ""
+description: "MS SQL Server에서 테이블 필드 수정·추가·삭제, 프로시저 이름 변경, IDENTITY 자동 증가값 초기화, pwdencrypt·pwdcompare로 패스워드를 암호화하는 방법 정리."
 ---
 
 요즘 MS SQL서버를 주로 만집니다. 회사에서 주로 쓰는DB라서 말이죠.. 그래서 MS SQL 서버 테이블 수정하는 법을 간단히 정리해봅니다.

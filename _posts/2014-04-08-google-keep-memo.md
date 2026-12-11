@@ -4,6 +4,7 @@ title: "메모정리"
 date: 2014-04-08
 tags: [일상]
 excerpt: ""
+description: "구글 Keep으로 간단한 메모와 할 일 목록을 관리하고 정리한 내용은 에버노트로 옮기는 메모 정리 방법."
 ---
 
 <p align="center"><img src="/assets/images/ScreenCapture-2015-05-16-PM-6.04.05.png" alt="구글 서비스 Keep" width="400"/><br />구글 서비스 Keep</p>

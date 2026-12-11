@@ -4,6 +4,7 @@ title: "[Delphi] DirectShow 강좌"
 date: 2013-03-20
 tags: [프로그래밍]
 excerpt: ""
+description: "Delphi XE2에서 DirectShow로 패널 위에 동영상을 재생하는 강좌. VCL 폼 구성부터 Winapi.DirectShow9 사용, 재생 코드까지 단계별로 설명합니다."
 ---
 
 ### DirectShow 강좌 1

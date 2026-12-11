@@ -4,6 +4,7 @@ title: "석션 마사지기"
 date: 2015-08-07
 tags: [일상]
 excerpt: ""
+description: "홈쇼핑에서 보고 구매한 석션 마사지기 사용 후기. 집에서 부항 효과를 내며 뭉친 어깨와 다리를 풀어 본 이야기."
 ---
 
 <p align="center"><img src="/assets/images/IMG_20150725_093400.jpg" alt="" width="400"/></p>

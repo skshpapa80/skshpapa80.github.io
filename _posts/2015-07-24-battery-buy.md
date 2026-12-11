@@ -4,6 +4,7 @@ title: "보조배터리 구입"
 date: 2015-07-24
 tags: [일상]
 excerpt: ""
+description: "갤럭시 S6 엣지와 함께 쓰려고 고른 삼성 정품 5200mAh 보조배터리 구매 후기."
 ---
 
 <p align="center"><img src="/assets/images/IMG_20150720_162908.jpg" alt="" width="400"/></p>

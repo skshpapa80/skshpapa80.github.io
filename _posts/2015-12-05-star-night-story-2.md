@@ -4,6 +4,7 @@ title: "별이 내리는 밤 이야기-Game Nights"
 date: 2015-12-05
 tags: [노트]
 excerpt: ""
+description: "웹툰 별이 내리는 밤 이야기에 나온 세가 새턴 고전 게임 Nights 이야기와 엔딩 영상 소개."
 ---
 
 <iframe width="560" height="315" src="https://www.youtube.com/embed/1qa1sAcFDhI" frameborder="0" allowfullscreen></iframe>

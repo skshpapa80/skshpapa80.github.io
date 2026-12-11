@@ -4,6 +4,7 @@ title: "[아이즈원] 장인이 만든 라비앙로즈 교차편집영상"
 date: 2018-12-15
 tags: [노트]
 excerpt: ""
+description: "프로듀스48 이후 빠져든 아이즈원 라비앙로즈 무대 교차편집 영상 소개."
 ---
 
 <iframe width="560" height="315" src="https://www.youtube.com/embed/C9o_izvuHa4" frameborder="0" allowfullscreen></iframe>
