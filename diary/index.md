@@ -135,7 +135,15 @@ permalink: /diary/
 
 <script>
     let currentViewDate = new Date(); // 현재 보고 있는 날짜
+    currentViewDate.setDate(1); // 월 이동 시 31일 등에서 달을 건너뛰지 않도록 1일로 고정
     let diaryData = {}; // JSON 데이터를 저장할 객체
+
+    // 빌드 시점에 실제로 있는 월별 일기 파일 목록 (없는 달은 요청하지 않아 404가 나지 않음)
+    const diaryFiles = new Set([
+        {%- for f in site.static_files -%}
+            {%- if f.path contains '/diary/diary_' and f.extname == '.json' -%}"{{ f.name }}",{%- endif -%}
+        {%- endfor -%}
+    ]);
 
     // 1. JSON 데이터 불러오기 (diary.json 파일이 같은 경로에 있어야 함)
     async function loadDiaryData() {
@@ -146,6 +154,12 @@ permalink: /diary/
     
         // 파일명 생성 예: data/diary_2026_04.json
         const fileName = `diary_${year}_${month}.json`;
+
+        diaryData = {};
+        if (!diaryFiles.has(fileName)) {
+            renderCalendar(); // 해당 월 일기 파일이 없으면 요청 없이 빈 캘린더만 그림
+            return;
+        }
 
         try {
             const response = await fetch(fileName);
