@@ -19,6 +19,14 @@ permalink: /photo/
             margin-bottom: 30px;
         }
 
+        /* 갤러리 제목 (h1 중복을 피하려고 h2 사용, 모양은 기존 h1과 동일) */
+        .gallery-title {
+            font-size: 2rem;
+            text-align: center;
+            color: #333;
+            margin-bottom: 30px;
+        }
+
         /* 갤러리 그리드 레이아웃 */
         .gallery-grid {
             display: grid;
@@ -186,7 +194,7 @@ permalink: /photo/
         }
 </style>
 
-<h1>나의 추억 갤러리</h1>
+<h2 class="gallery-title">나의 추억 갤러리</h2>
 
 <div class="about-lead">
     <p>2002년 파견 시절부터 2016년까지 가족 나들이, 일상, 출장길에서 찍은 사진을 모은 갤러리예요. 아내의 전시회, 두 딸이 자라는 모습, 서울 곳곳의 풍경이 담겨 있습니다.</p>
