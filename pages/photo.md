@@ -187,6 +187,11 @@ permalink: /photo/
 </style>
 
 <h1>나의 추억 갤러리</h1>
+
+<div class="about-lead">
+    <p>2002년 파견 시절부터 2016년까지 가족 나들이, 일상, 출장길에서 찍은 사진을 모은 갤러리예요. 아내의 전시회, 두 딸이 자라는 모습, 서울 곳곳의 풍경이 담겨 있습니다.</p>
+    <p>사진을 누르면 크게 볼 수 있고, 아래 버튼으로 페이지를 넘길 수 있어요. 출장과 여행에서 찍은 사진은 <a href="{{ '/note/' | relative_url }}">노트</a> 페이지의 출장기와 여행기에서 더 볼 수 있어요.</p>
+</div>
     
 <div class="gallery-grid" id="galleryGrid"></div>
 

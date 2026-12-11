@@ -111,6 +111,11 @@ permalink: /diary/
     }
 </style>
 
+<div class="about-lead">
+    <p>2003년부터 틈틈이 남겨 온 짧은 일기를 달력에 모아 둔 곳이에요. 그날 있었던 일, 회사와 프로젝트 이야기, 두 딸과 보낸 하루 같은 소소한 기록들입니다.</p>
+    <p>달력에서 점이 찍힌 날짜를 누르면 그날 쓴 일기가 나타나고, 위쪽 화살표로 달을 넘기며 지난 기록을 볼 수 있어요. 조금 더 긴 일상 이야기는 <a href="{{ '/archive/' | relative_url }}">아카이브</a>의 일상 글에서 볼 수 있어요.</p>
+</div>
+
 <div class="diary-split-layout">
     <div class="calendar-container">
         <div class="calendar-header">
