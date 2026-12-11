@@ -1,6 +1,7 @@
 ---
 layout: page
 title: 사이판(Saipan) 가족여행
+description: "2016년 12월 4박 5일 사이판 가족여행기 모음. 호텔 이야기와 여행 사진."
 permalink: /travel_saipan/
 ---
 

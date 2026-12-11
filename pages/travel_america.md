@@ -1,6 +1,7 @@
 ---
 layout: page
 title: 미국(America) 출장
+description: "2021년 미국 애틀랜타·조지아주 출장기 모음. 호텔, 조지아 아쿠아리움, 라니어 호수, 현지 맛집과 출장 준비부터 귀국까지."
 permalink: /travel_america/
 ---
 

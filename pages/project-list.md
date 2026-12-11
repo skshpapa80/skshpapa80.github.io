@@ -1,6 +1,7 @@
 ---
 layout: page
 title: Project List
+description: "Thira MES(C#, DevExpress)와 CMOS MOM(Java, Flutter PDA) 등 제조 MES 구축 프로젝트를 연도별로 정리한 목록."
 permalink: /project-list/
 ---
 

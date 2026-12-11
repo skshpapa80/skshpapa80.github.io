@@ -41,3 +41,12 @@ defaults:
       type: "posts"
     values:
       layout: "post"
+  # 검색엔진 소유 확인 파일은 사이트맵에서 제외
+  - scope:
+      path: "googlea35fced1f9de6ca8.html"
+    values:
+      sitemap: false
+  - scope:
+      path: "naver06084fa1790fdf731ef349d623083cb5.html"
+    values:
+      sitemap: false

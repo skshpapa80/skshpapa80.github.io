@@ -1,6 +1,7 @@
 ---
 layout: page
 title: 소개
+description: "두 딸의 아빠이자 MES 개발자인 선경선향아빠 소개. C#, Java, Delphi, MSSQL·Oracle 개발 경험과 Thira MES·CMOS MES 구축 이력."
 permalink: /about/
 ---
 

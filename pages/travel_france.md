@@ -1,6 +1,7 @@
 ---
 layout: page
 title: 프랑스(France) 파리 신혼여행
+description: "2006년 생애 첫 해외여행이었던 프랑스 파리 신혼여행 이야기 모음."
 permalink: /travel_france/
 ---
 

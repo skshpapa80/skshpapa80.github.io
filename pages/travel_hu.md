@@ -1,6 +1,7 @@
 ---
 layout: page
 title: 헝가리(Hungary) 출장
+description: "2024·2025년 헝가리 데브레첸 출장기 모음. 호텔·게스트하우스, 토카이 와인, 한식당, 장보기 리스트, 크리스마스 풍경, 여행 필수 앱."
 permalink: /travel_hu/
 ---
 

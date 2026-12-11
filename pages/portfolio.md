@@ -1,6 +1,7 @@
 ---
 layout: page
 title: Portfolio
+description: "대학 축제 동영상 재생기, CD-ROM 이미지 뷰어, 도면 뷰어, 제적부 색인, 첫 안드로이드 앱까지 개발자로 진행한 작업들의 경험담."
 permalink: /portfolio/
 ---
 

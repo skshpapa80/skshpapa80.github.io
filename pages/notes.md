@@ -1,6 +1,7 @@
 ---
 layout: page
 title: 노트
+description: "사진 갤러리, 프로젝트 목록, 개발 경험담, 헝가리·미국·중국 출장기와 홍콩·사이판·파리 여행기를 모은 노트 페이지."
 permalink: /note/
 ---
 

@@ -1,6 +1,7 @@
 ---
 layout: page
 title: Photo
+description: "가족 나들이와 여행에서 찍은 사진을 모은 선경선향아빠의 추억 갤러리."
 permalink: /photo/
 ---
 

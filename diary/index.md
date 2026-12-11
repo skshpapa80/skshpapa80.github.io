@@ -1,6 +1,7 @@
 ---
 layout: page
 title: 다이어리
+description: "달력에서 날짜를 눌러 그날의 일기를 읽는 선경선향아빠의 다이어리. 2003년부터 이어진 일상 기록."
 permalink: /diary/
 ---
 

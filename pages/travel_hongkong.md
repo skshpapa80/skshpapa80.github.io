@@ -1,6 +1,7 @@
 ---
 layout: page
 title: 홍콩 여행
+description: "2024·2025년 홍콩 가족여행기 모음. 옹핑, 스타의 거리, 딤섬 맛집, 쇼핑 리스트, 입국신고서 정보와 2박 3일 여행 계획."
 permalink: /travel_hongkong/
 ---
 

@@ -1,6 +1,7 @@
 ---
 layout: default
 title: 아카이브
+description: "2001년부터 지금까지 쓴 모든 글을 연도별로 모은 아카이브. 프로그래밍, 프로젝트, 일상, 노트 주제별로 골라 볼 수 있어요."
 permalink: /archive/
 ---
 {%- assign years = site.posts | group_by_exp: "p", "p.date | date: '%Y'" -%}

@@ -1,6 +1,7 @@
 ---
 layout: page
 title: 2004년 소개
+description: "2004년 병역특례 웹 프로그래머 시절의 프로필. 델파이로 프로그래밍을 시작한 24살 개발자의 취미, 자격증, 관심 분야."
 permalink: /about2004/
 ---
 

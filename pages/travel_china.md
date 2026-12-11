@@ -1,6 +1,7 @@
 ---
 layout: page
 title: 중국(China) 출장
+description: "2018~2019년 중국 혜주(후이저우) 장기 출장기 모음. 아파트 임대 생활, 현지 맛집, 출장 중 한국 방문과 가족 방문기."
 permalink: /travel_china/
 ---
 
