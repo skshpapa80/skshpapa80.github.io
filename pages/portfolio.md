@@ -111,6 +111,11 @@ permalink: /portfolio/
       <p class="portfolio-item__desc">Lazarus, DirectShow, LAV filter 동영상 플레이어</p>
       <p class="portfolio-item__more"><a href="{{ site.baseurl }}{% post_url 2025-10-14-labaseplayer %}">더 읽기</a></p>
     </li>
+    <li class="portfolio-item">
+      <h3 class="portfolio-item__title">MiniMES</h3>
+      <p class="portfolio-item__desc">C# WPF에서 ASP.NET Core Web API, Blazor 웹까지 확장한 학습용 MES(제조실행시스템)</p>
+      <p class="portfolio-item__more"><a href="{{ site.baseurl }}{% post_url 2026-12-02-csharp-mes-01 %}">더 읽기</a> · <a href="https://github.com/skshpapa80/MiniMES">GitHub</a></p>
+    </li>
   </ul>
 </section>
 
