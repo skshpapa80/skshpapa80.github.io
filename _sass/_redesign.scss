@@ -28,6 +28,11 @@
 .header-inner,
 .container { max-width: 1160px; }
 
+/* 긴 코드 줄이 페이지 전체를 옆으로 밀지 않게 한다 (코드 블록 안에서만 스크롤) */
+@media (max-width: 1160px) {
+  .container { max-width: 100%; }
+}
+
 .post-full { max-width: 780px; margin: 0 auto; }
 .page-content { max-width: 900px; margin: 0 auto; }
 
