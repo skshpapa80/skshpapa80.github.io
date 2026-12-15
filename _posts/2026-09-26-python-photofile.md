@@ -53,10 +53,6 @@ for tag_id, value in exif_data.items():
     print(f"{tag}: {value}")
 ```
 
-실행 결과:
-
-![](https://blog.kakaocdn.net/dna/dLMj2v/dJMcahzisl7/AAAAAAAAAAAAAAAAAAAAAHx-cXCqPVVtDNkFeRtnfSDDNe6bQI1yw-qIeX0FHjFz/img.png?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1798729199&allow_ip=&allow_referer=&signature=lKMQNiKUYLj7sa9U9wjhhb9R3jM%3D)
-
 #### 4\. 촬영 날짜만 추출하기
 
 사진 정리를 위해서는 날짜 정보만 있으면 됩니다.
@@ -86,8 +82,6 @@ date = get_photo_date("test_image/20250117_103910.jpg")
 print(date)
 ```
 
-출력:
-
 #### 5\. 날짜 형식 변경
 
 폴더명을 만들기 쉽게 변환합니다.
@@ -107,15 +101,9 @@ folder_name = dt.strftime("%Y-%m-%d")
 print(folder_name)
 ```
 
-출력:
-
 #### 6\. 사진 자동 분류 프로그램 만들기
 
 이제 지정된 폴더의 모든 사진을 읽어 날짜별로 정리해 보겠습니다.
-
-예시 구조
-
-![](https://blog.kakaocdn.net/dna/D6B1x/dJMcagmNOzs/AAAAAAAAAAAAAAAAAAAAABkPYXnh7dMLi7nTSaRawpKdU5wRL_WjHXTUt4OG3EkI/img.png?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1798729199&allow_ip=&allow_referer=&signature=YLCmlPMmva2MR5YoRuWu6LS5cBI%3D)
 
 실행 후
 

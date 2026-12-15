@@ -264,7 +264,7 @@ python -m streamlit run app.py
 2.  **입주사 계약/퇴거**: 드롭다운 메뉴로 빈 방을 선택하고 입주사 이름만 치면 DB에 즉시 반영됩니다.
 3.  **관리비 정산기**: 호실별 전기/수도 사용량만 넣고 버튼을 누르면, 항목별 계산부터 CSV 청구서 다운로드까지 한 번에 처리됩니다.
 
-![](https://blog.kakaocdn.net/dna/bafkDk/dJMcajcbNoa/AAAAAAAAAAAAAAAAAAAAACy3-ZdtQBdbRsKYm_ehSkDs_qKpV2LLgRmXCHg-Ne8r/img.png?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1798729199&allow_ip=&allow_referer=&signature=4Wo5pa66%2BB8EMKkuD6rErVdTxKE%3D)
+<p align="center"><img src="/assets/images/pytohn-streamlit.png" alt="streamlit" width="400"/></p> 
 
 ## 🏁 4연작 시리즈를 마치며...
 
